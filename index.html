@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ee4d2d">
+  <link rel="icon" href="data:,">
+  <title>WELL-DRESSED | Cửa hàng thời trang</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="store-header">
+    <div class="shell header-row">
+      <a class="brand" href="./" aria-label="WELL-DRESSED, trang chủ">WELL-DRESSED<span aria-hidden="true">.</span></a>
+      <label class="search">
+        <span class="sr-only">Tìm theo tên hoặc mã mẫu</span>
+        <input id="search" type="search" placeholder="Tìm theo tên hoặc mã mẫu">
+      </label>
+      <button id="open-saved" class="saved-toggle" type="button"><span aria-hidden="true">♡</span> Quan tâm <span id="saved-count">0</span></button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="shop-card" aria-labelledby="shop-title">
+      <div class="shop-avatar" aria-hidden="true">WD</div>
+      <div class="shop-info">
+        <h1 id="shop-title">WELL-DRESSED Official</h1>
+        <span class="shop-badge">Shopee Chính Hãng</span>
+        <ul class="shop-stats">
+          <li id="shop-count" hidden></li>
+          <li>Giao toàn quốc</li>
+          <li>Thanh toán bảo vệ bởi Shopee</li>
+        </ul>
+      </div>
+      <a class="button primary shop-link" href="https://shopee.vn/well_dressed_online" target="_blank" rel="noopener noreferrer">Vào Shop Shopee ↗</a>
+    </section>
+
+    <section id="top-section" class="top-section" aria-labelledby="top-title" hidden>
+      <div class="section-heading"><h2 id="top-title">Bán chạy nổi bật</h2></div>
+      <div id="top-products" class="top-products"></div>
+    </section>
+
+    <section aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <h2 id="catalog-title">Sản phẩm</h2>
+        <p id="result-count" aria-live="polite"></p>
+      </div>
+      <p id="sample-note" class="notice" hidden>Catalog minh họa. Bạn có thể mua sản phẩm thực tế tại Shop Shopee.</p>
+      <form class="filters" id="filters">
+        <div class="category-buttons" id="categories" role="group" aria-label="Danh mục"></div>
+        <div class="price-controls">
+          <div class="price-chips" id="price-chips" role="group" aria-label="Khoảng giá nhanh"></div>
+          <button id="discount-only" type="button" class="button chip" aria-pressed="false">Đang giảm giá</button>
+          <fieldset class="price-range">
+            <legend class="sr-only">Khoảng giá (đ)</legend>
+            <label><span>Giá từ</span><input id="min-price" type="number" min="0" step="1" inputmode="numeric" placeholder="0"></label>
+            <label><span>Đến</span><input id="max-price" type="number" min="0" step="1" inputmode="numeric" placeholder="Tối đa"></label>
+          </fieldset>
+        </div>
+        <div class="filter-options">
+          <label><span>Màu sắc</span><select id="color"><option value="">Tất cả màu</option></select></label>
+          <label><span>Size</span><select id="size"><option value="">Tất cả size</option></select></label>
+          <label class="sort"><span>Sắp xếp</span>
+            <select id="sort">
+              <option value="sold">Bán chạy</option>
+              <option value="low">Giá thấp → cao</option>
+              <option value="high">Giá cao → thấp</option>
+              <option value="discount">Giảm giá %</option>
+            </select>
+          </label>
+          <button class="button clear-filters" id="clear-filters" type="button">Xóa bộ lọc</button>
+        </div>
+      </form>
+      <p id="catalog-status" role="status">Đang tải sản phẩm…</p>
+      <div id="products" class="product-grid"></div>
+    </section>
+  </main>
+
+  <footer class="shell footer">
+    <section><h2>WELL-DRESSED</h2><p>Áo thun, sweater và hoodie cho phong cách mỗi ngày.</p></section>
+    <section><h2>Đặt hàng và chọn size</h2><p>Mở trang sản phẩm trên Shopee, xem bảng size rồi chọn màu và kích cỡ trước khi đặt hàng.</p></section>
+    <section><h2>Thanh toán qua Shopee</h2><p>100% đơn hàng được đặt và thanh toán trên Shopee theo chính sách bảo vệ người mua.</p></section>
+  </footer>
+
+  <dialog id="detail" class="detail" aria-labelledby="product-title">
+    <div class="dialog-heading">
+      <h2 id="product-title"></h2>
+      <form method="dialog"><button class="close" aria-label="Đóng chi tiết" autofocus>×</button></form>
+    </div>
+    <div id="detail-body"></div>
+  </dialog>
+  <dialog id="saved" class="drawer" aria-labelledby="saved-title">
+    <div class="dialog-heading">
+      <h2 id="saved-title">Quan tâm</h2>
+      <form method="dialog"><button class="close" aria-label="Đóng danh sách quan tâm" autofocus>×</button></form>
+    </div>
+    <div id="saved-body"></div>
+  </dialog>
+</body>
+</html>

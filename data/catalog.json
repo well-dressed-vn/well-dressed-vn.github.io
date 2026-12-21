@@ -446,7 +446,7 @@
       "normal_price": 330000,
       "promo_price": 280500,
       "discount_pct": 15,
-      "sold": 163,
+      "sold": 164,
       "stock": 4915,
       "colors": [
         "Đen"
@@ -1683,7 +1683,7 @@
       "normal_price": 250000,
       "promo_price": 250000,
       "discount_pct": 0,
-      "sold": 15,
+      "sold": 16,
       "stock": 1135,
       "colors": [
         "Be",
@@ -1856,7 +1856,7 @@
       "normal_price": 330000,
       "promo_price": 280500,
       "discount_pct": 15,
-      "sold": 277,
+      "sold": 279,
       "stock": 577,
       "colors": [
         "Trắng.",
@@ -1972,8 +1972,8 @@
       "normal_price": 290000,
       "promo_price": 290000,
       "discount_pct": 0,
-      "sold": 164,
-      "stock": 252,
+      "sold": 166,
+      "stock": 251,
       "colors": [
         "Đen",
         "Trắng"
@@ -2245,7 +2245,7 @@
       "promo_price": 349000,
       "discount_pct": 15,
       "sold": 5,
-      "stock": 5995,
+      "stock": 5993,
       "colors": [
         "Đen",
         "Xám tiêu"

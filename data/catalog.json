@@ -1857,7 +1857,7 @@
       "promo_price": 280500,
       "discount_pct": 15,
       "sold": 279,
-      "stock": 577,
+      "stock": 576,
       "colors": [
         "Trắng.",
         "Đen.",
@@ -1973,7 +1973,7 @@
       "promo_price": 290000,
       "discount_pct": 0,
       "sold": 166,
-      "stock": 251,
+      "stock": 250,
       "colors": [
         "Đen",
         "Trắng"
@@ -2089,7 +2089,7 @@
       "promo_price": 280500,
       "discount_pct": 15,
       "sold": 3,
-      "stock": 19997,
+      "stock": 19996,
       "colors": [
         "Đen",
         "Trắng",
@@ -2413,6 +2413,34 @@
         "https://down-vn.img.susercontent.com/file/vn-11134207-7ra0g-m8s2a8wpp0zo74"
       ],
       "shopee_url": "https://shopee.vn/product/693556647/25344277938"
+    },
+    {
+      "item_id": "58073459802",
+      "name": "Áo Thun Oversize Unisex WELL-DRESSED Heo 6 Múi Vén Áo In Mặt Trước Cotton 250GSM Form Rộng",
+      "category_key": "thun",
+      "category_label": "Áo Thun",
+      "normal_price": 330000,
+      "promo_price": 280500,
+      "discount_pct": 15,
+      "sold": 0,
+      "stock": 1000,
+      "colors": [
+        "Đen",
+        "Trắng"
+      ],
+      "sizes": [
+        "L",
+        "M",
+        "XXL",
+        "XL",
+        "S"
+      ],
+      "images": [
+        "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mx0xtkm0ohsv05",
+        "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mx0y6t45uvic4e",
+        "https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mx0y6la0qdq850"
+      ],
+      "shopee_url": "https://shopee.vn/product/693556647/58073459802"
     }
   ]
 }
